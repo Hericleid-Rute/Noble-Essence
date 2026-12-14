@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noble Essence Perfumaria</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f6f1;
+      color: #222;
+    }
+
+    header {
+      background: #171717;
+      color: #d6b56e;
+      text-align: center;
+      padding: 28px 10px;
+    }
+
+    header h1 {
+      letter-spacing: 3px;
+    }
+
+    header p {
+      color: white;
+      font-size: 12px;
+      margin-top: 8px;
+    }
+
+    nav {
+      background: #292929;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 10px;
+    }
+
+    .hero {
+      background: #24211c;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h2 {
+      color: #d6b56e;
+      margin-bottom: 15px;
+    }
+
+    .container {
+      padding: 30px 15px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .product {
+      background: white;
+      padding: 12px;
+      border-radius: 10px;
+    }
+
+    .product img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .product h3 {
+      margin: 10px 0;
+    }
+
+    .price {
+      color: #a27d35;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background: #171717;
+      color: #d6b56e;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      width: 100%;
+    }
+
+    footer {
+      background: #171717;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>NOBLE ESSENCE</h1>
+    <p>SUA ESSÊNCIA, SUA IDENTIDADE</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#produtos">Produtos</a>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <h2>Descubra a sua essência.</h2>
+    <p>Perfumes, cosméticos e calçados.</p>
+    <p>Elegância, qualidade e sofisticação.</p>
+  </section>
+
+  <main class="container" id="produtos">
+    <h2>Os nossos produtos</h2>
+
+    <div class="products">
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=500" alt="Perfume">
+        <h3>Perfumes</h3>
+        <p class="price">Consulte os preços</p>
+        <button>Ver produtos</button>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500" alt="Cosméticos">
+        <h3>Cosméticos</h3>
+        <p class="price">Consulte os preços</p>
+        <button>Ver produtos</button>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500" alt="Calçados">
+        <h3>Calçados</h3>
+        <p class="price">Consulte os preços</p>
+        <button>Ver produtos</button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <h3>NOBLE ESSENCE PERFUMARIA</h3>
+    <p>Sua Essência, Sua Identidade.</p>
+    <p>Moçambique</p>
+  </footer>
+
+</body>
+</html>

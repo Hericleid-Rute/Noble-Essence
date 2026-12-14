@@ -2,169 +2,201 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Noble Essence Perfumaria</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noble Essence | Sua Essência, Sua Identidade</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #f8f6f1;
-      color: #222;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: #faf9f6;
+  color: #222;
+}
 
-    header {
-      background: #171717;
-      color: #d6b56e;
-      text-align: center;
-      padding: 28px 10px;
-    }
+header {
+  background: #171717;
+  color: white;
+  padding: 22px 15px;
+  text-align: center;
+}
 
-    header h1 {
-      letter-spacing: 3px;
-    }
+header h1 {
+  color: #c6a45b;
+  letter-spacing: 3px;
+  font-family: Georgia, serif;
+}
 
-    header p {
-      color: white;
-      font-size: 12px;
-      margin-top: 8px;
-    }
+header p {
+  margin-top: 8px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
 
-    nav {
-      background: #292929;
-      padding: 15px;
-      text-align: center;
-    }
+nav {
+  background: #222;
+  padding: 14px;
+  text-align: center;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 10px;
-    }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+}
 
-    .hero {
-      background: #24211c;
-      color: white;
-      text-align: center;
-      padding: 60px 20px;
-    }
+.hero {
+  padding: 65px 20px;
+  text-align: center;
+  background: #eeeae2;
+}
 
-    .hero h2 {
-      color: #d6b56e;
-      margin-bottom: 15px;
-    }
+.hero h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
 
-    .container {
-      padding: 30px 15px;
-      text-align: center;
-    }
+.hero p {
+  color: #555;
+  line-height: 1.7;
+}
 
-    .products {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-      margin-top: 25px;
-    }
+.hero button {
+  background: #b99a57;
+  border: none;
+  padding: 13px 25px;
+  margin-top: 22px;
+  color: white;
+  cursor: pointer;
+}
 
-    .product {
-      background: white;
-      padding: 12px;
-      border-radius: 10px;
-    }
+section {
+  padding: 45px 20px;
+  text-align: center;
+}
 
-    .product img {
-      width: 100%;
-      height: 150px;
-      object-fit: cover;
-    }
+section h2 {
+  font-family: Georgia, serif;
+  margin-bottom: 25px;
+}
 
-    .product h3 {
-      margin: 10px 0;
-    }
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  max-width: 900px;
+  margin: auto;
+}
 
-    .price {
-      color: #a27d35;
-      font-weight: bold;
-      margin-bottom: 10px;
-    }
+.category {
+  background: white;
+  padding: 30px 15px;
+  border: 1px solid #e6dfd1;
+}
 
-    button {
-      background: #171717;
-      color: #d6b56e;
-      border: none;
-      padding: 12px;
-      border-radius: 5px;
-      width: 100%;
-    }
+.category h3 {
+  color: #9b7b3e;
+  margin-bottom: 10px;
+}
 
-    footer {
-      background: #171717;
-      color: white;
-      text-align: center;
-      padding: 25px;
-      margin-top: 30px;
-    }
-  </style>
+.products {
+  background: #f1eee8;
+}
+
+.product-placeholder {
+  background: white;
+  padding: 30px;
+  max-width: 400px;
+  margin: auto;
+  border: 1px solid #e6dfd1;
+}
+
+footer {
+  background: #171717;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+footer span {
+  color: #c6a45b;
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>NOBLE ESSENCE</h1>
-    <p>SUA ESSÊNCIA, SUA IDENTIDADE</p>
-  </header>
+<header>
+  <h1>NOBLE ESSENCE</h1>
+  <p>SUA ESSÊNCIA, SUA IDENTIDADE</p>
+</header>
 
-  <nav>
-    <a href="#inicio">Início</a>
-    <a href="#produtos">Produtos</a>
-  </nav>
+<nav>
+  <a href="#inicio">Início</a>
+  <a href="#categorias">Categorias</a>
+  <a href="#produtos">Produtos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
 
-  <section class="hero" id="inicio">
-    <h2>Descubra a sua essência.</h2>
-    <p>Perfumes, cosméticos e calçados.</p>
-    <p>Elegância, qualidade e sofisticação.</p>
-  </section>
+<div class="hero" id="inicio">
+  <h2>Elegância em cada detalhe</h2>
+  <p>
+    Descubra uma seleção especial de perfumes,
+    cosméticos e calçados que refletem a sua identidade.
+  </p>
+  <button onclick="document.getElementById('categorias').scrollIntoView({behavior:'smooth'})">
+    Explorar loja
+  </button>
+</div>
 
-  <main class="container" id="produtos">
-    <h2>Os nossos produtos</h2>
+<section id="categorias">
+  <h2>As nossas categorias</h2>
 
-    <div class="products">
-
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=500" alt="Perfume">
-        <h3>Perfumes</h3>
-        <p class="price">Consulte os preços</p>
-        <button>Ver produtos</button>
-      </div>
-
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500" alt="Cosméticos">
-        <h3>Cosméticos</h3>
-        <p class="price">Consulte os preços</p>
-        <button>Ver produtos</button>
-      </div>
-
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500" alt="Calçados">
-        <h3>Calçados</h3>
-        <p class="price">Consulte os preços</p>
-        <button>Ver produtos</button>
-      </div>
-
+  <div class="categories">
+    <div class="category">
+      <h3>Perfumes</h3>
+      <p>Fragrâncias para marcar presença.</p>
     </div>
-  </main>
 
-  <footer>
-    <h3>NOBLE ESSENCE PERFUMARIA</h3>
-    <p>Sua Essência, Sua Identidade.</p>
-    <p>Moçambique</p>
-  </footer>
+    <div class="category">
+      <h3>Cosméticos</h3>
+      <p>Cuidados e beleza.</p>
+    </div>
+
+    <div class="category">
+      <h3>Calçados</h3>
+      <p>Estilo para cada ocasião.</p>
+    </div>
+  </div>
+</section>
+
+<section class="products" id="produtos">
+  <h2>Produtos em destaque</h2>
+
+  <div class="product-placeholder">
+    <h3>Em breve</h3>
+    <p>Estamos a preparar uma seleção especial para si.</p>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Entre em contacto</h2>
+  <p>Estamos disponíveis para atender às suas encomendas.</p>
+</section>
+
+<footer>
+  <p>NOBLE ESSENCE</p>
+  <p><span>Sua Essência, Sua Identidade.</span></p>
+  <p>© 2026 Noble Essence. Todos os direitos reservados.</p>
+</footer>
 
 </body>
 </html>
